@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Allura&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/d02d164750.js" crossorigin="anonymous"></script>
+
+    <title>Funnel</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background-color: #171717;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .menu {
+            width: 85%;
+            max-width: 750px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .site-name {
+            width: 100%;
+            min-height: 18vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #c9a77b;
+            font-family: 'Allura', cursive;
+            font-size: clamp(4rem, 8vw, 5rem);
+            font-weight: normal;
+            text-align: center;
+        }
+
+        .menu > a {
+            width: 100%;
+            min-height: 18vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f0ede7;
+            color: #171717;
+            text-decoration: none;
+            text-align: center;
+            font-size: clamp(1.5rem, 4vw, 2.5rem);
+            font-weight: bold;
+            letter-spacing: 3px;
+            border-radius: 8px;
+            transition: background-color 0.3s ease,
+                        transform 0.3s ease;
+        }
+
+        .menu > a:hover {
+            background-color: #c9a77b;
+            transform: scale(1.02);
+        }
+
+        .home-social-links {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .home-social-link {
+            display: flex;
+            width: 40px;
+            height: 40px;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background-color: #f0ede7;
+            color: #2c1d12;
+            font-size: 16px;
+            text-decoration: none;
+            transition: background-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .home-social-link:hover,
+        .home-social-link:focus-visible {
+            background-color: #c9a77b;
+            transform: translateY(-2px);
+        }
+
+        @media (max-width: 600px) {
+            .menu {
+                width: 100%;
+                gap: 15px;
+            }
+
+            .menu > a {
+                min-height: 18vh;
+                letter-spacing: 2px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="menu">
+        <h1 class="site-name">Opal Woodgrain</h1>
+
+        <a href="abouts.html">ABOUT</a>
+        <a href="projects.html">PROJECTS</a>
+        <a href="projects.html#vlogs">VIDEOS</a>
+
+        <nav class="home-social-links" aria-label="Social media">
+            <a class="home-social-link" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+            </a>
+            <a class="home-social-link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a class="home-social-link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                <i class="fa-brands fa-facebook" aria-hidden="true"></i>
+            </a>
+        </nav>
+    </main>
+</body>
+
+</html>
