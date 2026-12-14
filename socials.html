@@ -28,40 +28,48 @@
         }
 
         .social-page {
-            width: min(90%, 700px);
+            width: min(90%, 900px);
             text-align: center;
         }
 
         .social-header {
-            margin-bottom: 32px;
+            margin-bottom: clamp(32px, 5vh, 48px);
         }
 
         .social-name {
-            margin-bottom: 8px;
+            position: fixed;
+            top: clamp(16px, 4vh, 40px);
+            left: 0;
+            width: 100%;
             color: #c9a77b;
             font-family: 'Allura', cursive;
-            font-size: clamp(4rem, 8vw, 5rem);
+            font-size: clamp(3rem, 8vw, 5rem);
             font-weight: normal;
             text-align: center;
+        }
+
+        .social-description {
+            font-size: clamp(1rem, 1.5vw, 1.25rem);
+            line-height: 1.5;
         }
 
         footer {
             display: flex;
             flex-wrap: wrap;
-            justify-content: center;
-            gap: 12px;
+            justify-content: space-evenly;
+            gap: clamp(12px, 2vw, 24px);
         }
 
         footer .icon-button {
-            width: 44px;
-            height: 44px;
+            width: clamp(44px, 5vw, 60px);
+            height: clamp(44px, 5vw, 60px);
             display: inline-flex;
             align-items: center;
             justify-content: center;
             border: 0;
             border-radius: 50%;
             color: #fff;
-            font-size: 20px;
+            font-size: clamp(20px, 2vw, 26px);
             text-decoration: none;
         }
 
