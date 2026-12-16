@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Social Links</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Allura&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/d02d164750.js" crossorigin="anonymous"></script>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            background: #171717;
+            color: #f0ede7;
+            font-family: Arial, sans-serif;
+        }
+
+        .social-page {
+            width: min(90%, 900px);
+            text-align: center;
+        }
+
+        .social-header {
+            margin-bottom: clamp(32px, 5vh, 48px);
+        }
+
+        .social-name {
+            position: fixed;
+            top: clamp(16px, 4vh, 40px);
+            left: 0;
+            width: 100%;
+            color: #c9a77b;
+            font-family: 'Allura', cursive;
+            font-size: clamp(3rem, 8vw, 5rem);
+            font-weight: normal;
+            text-align: center;
+        }
+
+        .social-description {
+            font-size: clamp(1rem, 1.5vw, 1.25rem);
+            line-height: 1.5;
+        }
+
+        footer {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            gap: clamp(12px, 2vw, 24px);
+        }
+
+        footer .icon-button {
+            width: clamp(44px, 5vw, 60px);
+            height: clamp(44px, 5vw, 60px);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border: 0;
+            border-radius: 50%;
+            color: #fff;
+            font-size: clamp(20px, 2vw, 26px);
+            text-decoration: none;
+        }
+
+        footer .icon-button.youtube {
+            background-color: #ff0000;
+        }
+
+        footer .icon-button.envelope {
+            background-color: #4a90e2;
+        }
+
+        footer .icon-button.phone {
+            background-color: #4a90e2;
+        }
+
+        footer .icon-button.facebook {
+            background-color: #1877F2;
+        }
+
+        footer .icon-button.instagram {
+            background: radial-gradient(circle at 30% 107%,
+                #fdf497 0%,
+                #fdf497 5%,
+                #fd5949 45%,
+                #d6249f 60%,
+                #285AEB 90%);
+        }
+
+        footer .icon-button.pinterest {
+            background-color: #E60023;
+        }
+    </style>
+</head>
+
+<body>
+    <main class="social-page">
+        <header class="social-header">
+            <h1 class="social-name">Opal Woodgrain</h1>
+            <p class="social-description">Follow along for my latest projects, updates, and everyday moments.</p>
+        </header>
+
+        <footer>
+            <a class="icon-button youtube" href="#" aria-label="YouTube">
+                <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+            </a>
+            
+            <a class="icon-button facebook" href="#" aria-label="Facebook">
+                <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+            </a>
+            <!-- <a class="icon-button instagram" href="#" aria-label="Instagram">
+                <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </a> -->
+            <a class="icon-button pinterest" href="#" aria-label="Pinterest">
+                <i class="fa-brands fa-pinterest-p" aria-hidden="true"></i>
+            </a>
+            <a class="icon-button envelope" href="mailto:placeholder@example.com" aria-label="Email">
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+            </a>
+            <a class="icon-button phone" href="#" aria-label="Phone">
+                <i class="fa-solid fa-phone" aria-hidden="true"></i>
+            </a>
+
+        </footer>
+    </main>
+</body>
+
+</html>
