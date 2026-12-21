@@ -99,19 +99,30 @@
             transform: translateY(-2px);
         }
 
-        /*
-        @media (max-width: 600px) {
+        @media (max-width: 600px), (max-height: 500px) {
+            body {
+                padding: 12px;
+            }
+
             .menu {
                 width: 100%;
-                gap: 15px;
+                gap: clamp(8px, 2vh, 14px);
+            }
+
+            .site-name {
+                min-height: clamp(2rem, 10vh, 5rem);
             }
 
             .menu > a {
-                min-height: 18vh;
+                min-height: clamp(3rem, 12vh, 5rem);
                 letter-spacing: 2px;
             }
+
+            .home-social-link {
+                width: clamp(36px, 7vw, 48px);
+                height: clamp(36px, 7vw, 48px);
+            }
         }
-        */
     </style>
 </head>
 
