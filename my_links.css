@@ -123,3 +123,21 @@
                 height: clamp(36px, 7vw, 48px);
             }
         }
+
+        @media (orientation: landscape) and (max-height: 600px) {
+    html {
+        height: auto;
+        overflow-y: auto;
+        overscroll-behavior-y: auto;
+    }
+
+    body {
+        position: static;
+        height: auto;
+        min-height: 100vh;
+        min-height: 100dvh;
+        align-items: flex-start;
+        overflow: visible;
+        overscroll-behavior: auto;
+    }
+}
